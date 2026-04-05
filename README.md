@@ -1,2 +1,2 @@
 # MOR
-beginner python programmer
+beginner python programming in github
